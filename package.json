@@ -1,5 +1,5 @@
 {
-  "name": "tasksync-mcp",
+  "name": "@iflow-mcp/tasksync-mcp",
   "version": "1.0.9",
   "description": "TaskSync MCP server for filesystem access and review feedback",
   "license": "MIT",
